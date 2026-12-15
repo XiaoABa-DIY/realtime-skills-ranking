@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T03:45:32.270Z",
+  "generatedAt": "2026-12-15T23:53:54.173Z",
   "source": "github-search",
   "candidates": [
     {
       "repo": "tt-a1i/archify",
       "name": "archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "stars": 110423,
-      "forks": 7609,
+      "stars": 110946,
+      "forks": 7617,
       "htmlUrl": "https://github.com/tt-a1i/archify",
       "language": "JavaScript",
       "topics": [
@@ -49,12 +49,12 @@
       "confidence": 100
     },
     {
-      "repo": "Egonex-AI/Understand-Anything",
+      "repo": "KnowifyLab/Understand-Anything",
       "name": "Understand-Anything",
       "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-      "stars": 96428,
-      "forks": 8200,
-      "htmlUrl": "https://github.com/Egonex-AI/Understand-Anything",
+      "stars": 96556,
+      "forks": 8206,
+      "htmlUrl": "https://github.com/KnowifyLab/Understand-Anything",
       "language": "TypeScript",
       "topics": [
         "antigravity-skills",
@@ -84,6 +84,7 @@
         "understand-anything-plugin/skills/understand-figma/SKILL.md",
         "understand-anything-plugin/skills/understand-knowledge/SKILL.md",
         "understand-anything-plugin/skills/understand-onboard/SKILL.md",
+        "understand-anything-plugin/skills/understand-publish/SKILL.md",
         "understand-anything-plugin/skills/understand/SKILL.md"
       ],
       "matchedQuery": "codex-skills",
@@ -100,8 +101,8 @@
       "repo": "Nutlope/hallmark",
       "name": "hallmark",
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-      "stars": 70362,
-      "forks": 4004,
+      "stars": 70593,
+      "forks": 4024,
       "htmlUrl": "https://github.com/Nutlope/hallmark",
       "language": "CSS",
       "topics": [],
@@ -120,8 +121,8 @@
       "repo": "K-Dense-AI/scientific-agent-skills",
       "name": "scientific-agent-skills",
       "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
-      "stars": 60570,
-      "forks": 5270,
+      "stars": 60656,
+      "forks": 5276,
       "htmlUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "language": "Python",
       "topics": [
@@ -343,8 +344,8 @@
       "repo": "alchaincyf/huashu-design",
       "name": "huashu-design",
       "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
-      "stars": 32290,
-      "forks": 3366,
+      "stars": 32341,
+      "forks": 3371,
       "htmlUrl": "https://github.com/alchaincyf/huashu-design",
       "language": "HTML",
       "topics": [
@@ -384,8 +385,8 @@
       "repo": "microsoft/SkillOpt",
       "name": "SkillOpt",
       "description": "SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.",
-      "stars": 19945,
-      "forks": 1896,
+      "stars": 19977,
+      "forks": 1895,
       "htmlUrl": "https://github.com/microsoft/SkillOpt",
       "language": "Python",
       "topics": [
@@ -417,8 +418,8 @@
       "repo": "SnailSploit/Claude-Red",
       "name": "Claude-Red",
       "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-      "stars": 12167,
-      "forks": 1736,
+      "stars": 12187,
+      "forks": 1740,
       "htmlUrl": "https://github.com/SnailSploit/Claude-Red",
       "language": "Python",
       "topics": [
@@ -530,8 +531,8 @@
       "repo": "elementalsouls/Claude-OSINT",
       "name": "Claude-OSINT",
       "description": "8 Claude skills · 100+ recon capabilities · 80 secret-regex patterns · 80+ dorks · 9 read-only credential validators · 27 attack-path templates · ~10,000 lines of structured tradecraft. Drop-in SKILL.md files that turn Claude into a god-mode external recon operator for authorized red-team and bug-bounty engagements.",
-      "stars": 3296,
-      "forks": 591,
+      "stars": 3299,
+      "forks": 592,
       "htmlUrl": "https://github.com/elementalsouls/Claude-OSINT",
       "language": "Python",
       "topics": ["agentskills", "claude", "skills"],
@@ -597,7 +598,7 @@
       "repo": "feichanggege/ecommerce-visual-copywriting-skill",
       "name": "ecommerce-visual-copywriting-skill",
       "description": "电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main images, PDP/A+, copywriting, localization, evidence-aware compliance and image prompts.",
-      "stars": 1774,
+      "stars": 1778,
       "forks": 202,
       "htmlUrl": "https://github.com/feichanggege/ecommerce-visual-copywriting-skill",
       "language": "Python",
@@ -668,8 +669,8 @@
       "repo": "dhicoc/dsh-reverse-skill",
       "name": "dsh-reverse-skill",
       "description": "Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineering, authorized pentesting and security research skill pack.",
-      "stars": 607,
-      "forks": 108,
+      "stars": 609,
+      "forks": 107,
       "htmlUrl": "https://github.com/dhicoc/dsh-reverse-skill",
       "language": "PowerShell",
       "topics": [
@@ -741,7 +742,7 @@
       "repo": "itsthecsguy/ratchet",
       "name": "ratchet",
       "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
-      "stars": 574,
+      "stars": 580,
       "forks": 39,
       "htmlUrl": "https://github.com/itsthecsguy/ratchet",
       "language": "Rust",
@@ -773,7 +774,7 @@
       "repo": "tizzy916/humanities-writing-companion",
       "name": "humanities-writing-companion",
       "description": "End-to-end humanities writing assistant — an Agent Skill (open SKILL.md format). 11 modes from Socratic research-question sharpening through AI-use disclosure. Bilingual (EN/中文), discipline-aware (literature/history/philosophy/art/religion/linguistics + cross-disciplinary). Four-layer critique, calibratable devils advocate, voice preservation.",
-      "stars": 531,
+      "stars": 532,
       "forks": 50,
       "htmlUrl": "https://github.com/tizzy916/humanities-writing-companion",
       "language": "Python",
@@ -1284,6 +1285,26 @@
       "confidence": 70
     },
     {
+      "repo": "Ares-Oracle-System/ares-skill",
+      "name": "ares-skill",
+      "description": "A single-file Codex skill for reviewing revisions, recovering interrupted tasks and verifying delivery. 中文工作流 · MIT license in SKILL.md.",
+      "stars": 2,
+      "forks": 1,
+      "htmlUrl": "https://github.com/Ares-Oracle-System/ares-skill",
+      "language": "",
+      "topics": [],
+      "skillMdPaths": ["SKILL.md"],
+      "matchedQuery": "chinese-skills",
+      "reason": {
+        "zh": "可能是带中文说明或中文教程的 SKILL.md 项目。",
+        "en": "Potential SKILL.md project with Chinese docs or tutorials."
+      },
+      "alreadyCurated": false,
+      "suggestedCategory": "chinese-localization",
+      "suggestedAudiences": ["developer", "beginner"],
+      "confidence": 70
+    },
+    {
       "repo": "CatherineHasAGun/absurdity",
       "name": "absurdity",
       "description": "把任何正常内容，一本正经地变成中文互联网「抽象」内容——抽象文案、复古梗图、正经旁白配音、抽象视频脚本及成片，分阶段确认产出。适用于所有遵循 SKILL.md 规范的 Agent 平台。",
@@ -1301,26 +1322,6 @@
       "alreadyCurated": false,
       "suggestedCategory": "chinese-localization",
       "suggestedAudiences": ["beginner"],
-      "confidence": 70
-    },
-    {
-      "repo": "Mvyvn/dsh-skill-manager",
-      "name": "dsh-skill-manager",
-      "description": "为 DSH 打造的技能管理器插件：扫描/一键导入技能、分组启停、默认组与全部禁用、会话级选择器、全中文 UI，AI 可经 skillmg_* 工具自主管理。A DSH skill-manager plugin: scan & one-click import skills, group enable/disable via atomic SKILL.md rename, default group & all-off mode, per-session picker, all-Chinese UI, and AI self-service via skillmg_* tools.",
-      "stars": 2,
-      "forks": 0,
-      "htmlUrl": "https://github.com/Mvyvn/dsh-skill-manager",
-      "language": "JavaScript",
-      "topics": ["dsh", "dsh-plugin"],
-      "skillMdPaths": ["skills/skill-grouping/SKILL.md"],
-      "matchedQuery": "chinese-skills",
-      "reason": {
-        "zh": "可能是带中文说明或中文教程的 SKILL.md 项目。",
-        "en": "Potential SKILL.md project with Chinese docs or tutorials."
-      },
-      "alreadyCurated": false,
-      "suggestedCategory": "chinese-localization",
-      "suggestedAudiences": ["developer", "design", "productivity", "beginner"],
       "confidence": 70
     },
     {
