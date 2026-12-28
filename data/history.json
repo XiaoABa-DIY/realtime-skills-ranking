@@ -1,18 +1,11 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-27T23:56:33.134Z",
+  "generatedAt": "2026-12-28T05:21:28.098Z",
   "retentionDays": 180,
   "repositories": [
     {
       "repo": "bergside/awesome-design-skills",
       "samples": [
-        {
-          "date": "2026-07-01",
-          "stars": 1495,
-          "forks": 138,
-          "rank": 4,
-          "rankByCategory": 1
-        },
         {
           "date": "2026-07-02",
           "stars": 1514,
@@ -1265,19 +1258,19 @@
           "forks": 397,
           "rank": 3,
           "rankByCategory": 1
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 4208,
+          "forks": 398,
+          "rank": 3,
+          "rankByCategory": 1
         }
       ]
     },
     {
       "repo": "FrancyJGLisboa/agent-skill-creator",
       "samples": [
-        {
-          "date": "2026-07-01",
-          "stars": 1699,
-          "forks": 213,
-          "rank": 3,
-          "rankByCategory": 1
-        },
         {
           "date": "2026-07-02",
           "stars": 1709,
@@ -2530,19 +2523,19 @@
           "forks": 266,
           "rank": 5,
           "rankByCategory": 1
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 2425,
+          "forks": 266,
+          "rank": 5,
+          "rankByCategory": 1
         }
       ]
     },
     {
       "repo": "lingxling/awesome-skills-cn",
       "samples": [
-        {
-          "date": "2026-07-01",
-          "stars": 161,
-          "forks": 32,
-          "rank": 7,
-          "rankByCategory": 1
-        },
         {
           "date": "2026-07-02",
           "stars": 166,
@@ -3795,19 +3788,19 @@
           "forks": 56,
           "rank": 7,
           "rankByCategory": 1
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 349,
+          "forks": 56,
+          "rank": 7,
+          "rankByCategory": 1
         }
       ]
     },
     {
       "repo": "openai/skills",
       "samples": [
-        {
-          "date": "2026-07-01",
-          "stars": 23117,
-          "forks": 1565,
-          "rank": 2,
-          "rankByCategory": 1
-        },
         {
           "date": "2026-07-02",
           "stars": 23169,
@@ -5060,19 +5053,19 @@
           "forks": 2225,
           "rank": 2,
           "rankByCategory": 1
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 30849,
+          "forks": 2228,
+          "rank": 2,
+          "rankByCategory": 1
         }
       ]
     },
     {
       "repo": "redfox-data/redfox-community",
       "samples": [
-        {
-          "date": "2026-07-01",
-          "stars": 193,
-          "forks": 32,
-          "rank": 6,
-          "rankByCategory": 1
-        },
         {
           "date": "2026-07-02",
           "stars": 199,
@@ -6325,19 +6318,19 @@
           "forks": 67,
           "rank": 6,
           "rankByCategory": 1
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 487,
+          "forks": 68,
+          "rank": 6,
+          "rankByCategory": 1
         }
       ]
     },
     {
       "repo": "Weizhena/Deep-Research-skills",
       "samples": [
-        {
-          "date": "2026-07-01",
-          "stars": 1443,
-          "forks": 112,
-          "rank": 5,
-          "rankByCategory": 2
-        },
         {
           "date": "2026-07-02",
           "stars": 1467,
@@ -7590,19 +7583,19 @@
           "forks": 225,
           "rank": 4,
           "rankByCategory": 2
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 2793,
+          "forks": 226,
+          "rank": 4,
+          "rankByCategory": 2
         }
       ]
     },
     {
       "repo": "Yuan1z0825/nature-skills",
       "samples": [
-        {
-          "date": "2026-07-01",
-          "stars": 24999,
-          "forks": 1516,
-          "rank": 1,
-          "rankByCategory": 1
-        },
         {
           "date": "2026-07-02",
           "stars": 25318,
@@ -8852,6 +8845,13 @@
         {
           "date": "2026-12-27",
           "stars": 58421,
+          "forks": 2981,
+          "rank": 1,
+          "rankByCategory": 1
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 58442,
           "forks": 2981,
           "rank": 1,
           "rankByCategory": 1
