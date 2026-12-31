@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-30T22:55:31.227Z",
+  "generatedAt": "2026-12-31T03:28:36.590Z",
   "source": "agent-skills-radar",
   "categories": [
     {
@@ -93,24 +93,24 @@
         "skills/nature-statistics/SKILL.md",
         "skills/nature-writing/SKILL.md"
       ],
-      "stars": 58747,
+      "stars": 58758,
       "forks": 2990,
       "openIssues": 1,
-      "watchers": 58747,
+      "watchers": 58758,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": ["codex-skills", "nature", "nature-skills"],
       "homepage": "",
       "htmlUrl": "https://github.com/Yuan1z0825/nature-skills",
       "createdAt": "2026-04-24T03:11:46Z",
-      "updatedAt": "2026-12-30T22:49:55Z",
-      "pushedAt": "2026-12-30T06:05:53Z",
-      "lastFetchedAt": "2026-12-30T22:55:31.227Z",
+      "updatedAt": "2026-12-31T03:26:40Z",
+      "pushedAt": "2026-12-31T02:24:46Z",
+      "lastFetchedAt": "2026-12-31T03:28:36.590Z",
       "fetchStatus": "ok",
       "rank": 1,
       "rankByCategory": 1,
-      "growth7d": 694,
-      "growth30d": 3124,
+      "growth7d": 591,
+      "growth30d": 3041,
       "rankDelta7d": 0,
       "rankDelta30d": 0,
       "trendStatus": "ready",
@@ -150,19 +150,19 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2026-12-30T22:55:34.608Z",
+          "fetchedAt": "2026-12-31T03:28:39.824Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2026-12-30T22:55:34.608Z",
+          "fetchedAt": "2026-12-31T03:28:39.824Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-timeline",
-          "fetchedAt": "2026-12-30T22:55:34.608Z",
+          "fetchedAt": "2026-12-31T03:28:39.824Z",
           "ok": true,
           "errors": []
         }
@@ -236,24 +236,24 @@
         "skills/.system/skill-creator/SKILL.md",
         "skills/.system/skill-installer/SKILL.md"
       ],
-      "stars": 30922,
+      "stars": 30931,
       "forks": 2230,
       "openIssues": 303,
-      "watchers": 30922,
+      "watchers": 30931,
       "language": "Python",
       "license": "",
       "topics": [],
       "homepage": "",
       "htmlUrl": "https://github.com/openai/skills",
       "createdAt": "2025-11-25T06:25:42Z",
-      "updatedAt": "2026-12-30T21:46:49Z",
+      "updatedAt": "2026-12-31T03:26:21Z",
       "pushedAt": "2026-10-28T17:31:41Z",
-      "lastFetchedAt": "2026-12-30T22:55:31.227Z",
+      "lastFetchedAt": "2026-12-31T03:28:36.590Z",
       "fetchStatus": "ok",
       "rank": 2,
       "rankByCategory": 1,
-      "growth7d": 189,
-      "growth30d": 1683,
+      "growth7d": 168,
+      "growth30d": 1681,
       "rankDelta7d": 0,
       "rankDelta30d": 0,
       "trendStatus": "ready",
@@ -296,13 +296,13 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2026-12-30T22:55:34.608Z",
+          "fetchedAt": "2026-12-31T03:28:39.824Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2026-12-30T22:55:34.608Z",
+          "fetchedAt": "2026-12-31T03:28:39.824Z",
           "ok": false,
           "errors": []
         }
@@ -412,10 +412,10 @@
         "skills/vibrant/SKILL.md",
         "skills/vintage/SKILL.md"
       ],
-      "stars": 4237,
+      "stars": 4238,
       "forks": 400,
       "openIssues": 19,
-      "watchers": 4237,
+      "watchers": 4238,
       "language": "",
       "license": "MIT",
       "topics": [
@@ -441,14 +441,14 @@
       "homepage": "https://www.typeui.sh/design-skills",
       "htmlUrl": "https://github.com/bergside/awesome-design-skills",
       "createdAt": "2026-03-09T08:55:36Z",
-      "updatedAt": "2026-12-30T22:14:10Z",
+      "updatedAt": "2026-12-31T03:15:45Z",
       "pushedAt": "2026-06-28T10:05:22Z",
-      "lastFetchedAt": "2026-12-30T22:55:31.227Z",
+      "lastFetchedAt": "2026-12-31T03:28:36.590Z",
       "fetchStatus": "ok",
       "rank": 3,
       "rankByCategory": 1,
-      "growth7d": 79,
-      "growth30d": 389,
+      "growth7d": 69,
+      "growth30d": 384,
       "rankDelta7d": 0,
       "rankDelta30d": 0,
       "trendStatus": "ready",
@@ -494,13 +494,13 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2026-12-30T22:55:34.608Z",
+          "fetchedAt": "2026-12-31T03:28:39.824Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2026-12-30T22:55:34.608Z",
+          "fetchedAt": "2026-12-31T03:28:39.824Z",
           "ok": false,
           "errors": []
         }
@@ -588,12 +588,12 @@
       "createdAt": "2025-12-29T05:00:00Z",
       "updatedAt": "2026-12-30T22:31:55Z",
       "pushedAt": "2026-08-23T03:25:28Z",
-      "lastFetchedAt": "2026-12-30T22:55:31.227Z",
+      "lastFetchedAt": "2026-12-31T03:28:36.590Z",
       "fetchStatus": "ok",
       "rank": 4,
       "rankByCategory": 2,
-      "growth7d": 69,
-      "growth30d": 184,
+      "growth7d": 62,
+      "growth30d": 181,
       "rankDelta7d": 0,
       "rankDelta30d": 0,
       "trendStatus": "ready",
@@ -639,13 +639,13 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2026-12-30T22:55:34.608Z",
+          "fetchedAt": "2026-12-31T03:28:39.824Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2026-12-30T22:55:34.608Z",
+          "fetchedAt": "2026-12-31T03:28:39.824Z",
           "ok": false,
           "errors": []
         }
@@ -717,7 +717,7 @@
       "createdAt": "2025-10-18T15:01:46Z",
       "updatedAt": "2026-12-28T20:47:40Z",
       "pushedAt": "2026-09-15T17:31:46Z",
-      "lastFetchedAt": "2026-12-30T22:55:31.227Z",
+      "lastFetchedAt": "2026-12-31T03:28:36.590Z",
       "fetchStatus": "ok",
       "rank": 5,
       "rankByCategory": 1,
@@ -774,13 +774,13 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2026-12-30T22:55:34.608Z",
+          "fetchedAt": "2026-12-31T03:28:39.824Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2026-12-30T22:55:34.608Z",
+          "fetchedAt": "2026-12-31T03:28:39.824Z",
           "ok": false,
           "errors": []
         }
@@ -964,10 +964,10 @@
         "skills/youtube-video-downloader/SKILL.md",
         "skills/zhihu-rewrite/SKILL.md"
       ],
-      "stars": 490,
+      "stars": 491,
       "forks": 68,
       "openIssues": 0,
-      "watchers": 490,
+      "watchers": 491,
       "language": "Python",
       "license": "",
       "topics": [
@@ -986,13 +986,13 @@
       "homepage": "",
       "htmlUrl": "https://github.com/redfox-data/redfox-community",
       "createdAt": "2026-05-12T06:26:09Z",
-      "updatedAt": "2026-12-29T02:26:45Z",
+      "updatedAt": "2026-12-31T00:04:34Z",
       "pushedAt": "2026-11-24T07:29:18Z",
-      "lastFetchedAt": "2026-12-30T22:55:31.227Z",
+      "lastFetchedAt": "2026-12-31T03:28:36.590Z",
       "fetchStatus": "ok",
       "rank": 6,
       "rankByCategory": 1,
-      "growth7d": 7,
+      "growth7d": 6,
       "growth30d": 19,
       "rankDelta7d": 0,
       "rankDelta30d": 0,
@@ -1033,19 +1033,19 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2026-12-30T22:55:34.608Z",
+          "fetchedAt": "2026-12-31T03:28:39.824Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2026-12-30T22:55:34.608Z",
+          "fetchedAt": "2026-12-31T03:28:39.824Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-timeline",
-          "fetchedAt": "2026-12-30T22:55:34.608Z",
+          "fetchedAt": "2026-12-31T03:28:39.824Z",
           "ok": true,
           "errors": []
         }
@@ -9544,10 +9544,10 @@
         "antigravity-awesome-skills/plugins/agentic-bundle-aas-observability-ir/skills/postmortem-writing/SKILL.md",
         "antigravity-awesome-skills/plugins/agentic-bundle-aas-observability-ir/skills/slo-implementation/SKILL.md"
       ],
-      "stars": 350,
+      "stars": 351,
       "forks": 57,
       "openIssues": 9,
-      "watchers": 350,
+      "watchers": 351,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -9568,14 +9568,14 @@
       "homepage": "",
       "htmlUrl": "https://github.com/lingxling/awesome-skills-cn",
       "createdAt": "2026-02-13T01:01:34Z",
-      "updatedAt": "2026-12-28T15:33:53Z",
+      "updatedAt": "2026-12-31T02:49:21Z",
       "pushedAt": "2026-12-30T13:31:26Z",
-      "lastFetchedAt": "2026-12-30T22:55:31.227Z",
+      "lastFetchedAt": "2026-12-31T03:28:36.590Z",
       "fetchStatus": "ok",
       "rank": 7,
       "rankByCategory": 1,
       "growth7d": 5,
-      "growth30d": 8,
+      "growth30d": 9,
       "rankDelta7d": 0,
       "rankDelta30d": 0,
       "trendStatus": "ready",
@@ -9639,13 +9639,13 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2026-12-30T22:55:34.608Z",
+          "fetchedAt": "2026-12-31T03:28:39.824Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2026-12-30T22:55:34.608Z",
+          "fetchedAt": "2026-12-31T03:28:39.824Z",
           "ok": false,
           "errors": []
         }
@@ -9674,6 +9674,6 @@
   },
   "sourceBreakdown": { "github": 7 },
   "totalEcosystemSources": 6,
-  "lastEcosystemSync": "2026-12-30T22:55:34.608Z",
+  "lastEcosystemSync": "2026-12-31T03:28:39.824Z",
   "hnMentionsCount": 0
 }
