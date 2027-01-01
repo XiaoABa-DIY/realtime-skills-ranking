@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-31T18:58:11.874Z",
+  "generatedAt": "2027-01-01T00:14:28.023Z",
   "source": "agent-skills-radar",
   "categories": [
     {
@@ -93,24 +93,24 @@
         "skills/nature-statistics/SKILL.md",
         "skills/nature-writing/SKILL.md"
       ],
-      "stars": 58801,
-      "forks": 2994,
-      "openIssues": 1,
-      "watchers": 58801,
+      "stars": 58803,
+      "forks": 2995,
+      "openIssues": 2,
+      "watchers": 58803,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": ["codex-skills", "nature", "nature-skills"],
       "homepage": "",
       "htmlUrl": "https://github.com/Yuan1z0825/nature-skills",
       "createdAt": "2026-04-24T03:11:46Z",
-      "updatedAt": "2026-12-31T18:42:21Z",
+      "updatedAt": "2026-12-31T19:32:55Z",
       "pushedAt": "2026-12-31T11:15:46Z",
-      "lastFetchedAt": "2026-12-31T18:58:11.874Z",
+      "lastFetchedAt": "2027-01-01T00:14:28.023Z",
       "fetchStatus": "ok",
       "rank": 1,
       "rankByCategory": 1,
-      "growth7d": 634,
-      "growth30d": 3084,
+      "growth7d": 542,
+      "growth30d": 2939,
       "rankDelta7d": 0,
       "rankDelta30d": 0,
       "trendStatus": "ready",
@@ -150,19 +150,19 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2026-12-31T18:58:15.178Z",
+          "fetchedAt": "2027-01-01T00:14:31.638Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2026-12-31T18:58:15.178Z",
+          "fetchedAt": "2027-01-01T00:14:31.638Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-timeline",
-          "fetchedAt": "2026-12-31T18:58:15.178Z",
+          "fetchedAt": "2027-01-01T00:14:31.638Z",
           "ok": true,
           "errors": []
         }
@@ -172,146 +172,6 @@
       "hasReadme": true,
       "hasRelease": false,
       "id": "Yuan1z0825/nature-skills"
-    },
-    {
-      "repo": "openai/skills",
-      "name": "OpenAI Skills Catalog",
-      "descriptionZh": "OpenAI Codex Skills Catalog，适合了解官方 SKILL.md 组织方式和可复用技能结构。",
-      "descriptionEn": "OpenAI Codex Skills Catalog for learning official SKILL.md structure and reusable skill patterns.",
-      "readmeSnippetZh": "",
-      "readmeSnippetEn": "> [!IMPORTANT]\n> **This repository is deprecated.** For current Codex skill and plugin examples, use the [OpenAI Plugins repository](https://github.com/openai/plugins). If you want to add your own skills to Codex, follow the [Build plugins](https://developers.openai.com/codex/plugins/build) guide, which includes instructions for creating a skill-only plugin.\n\n# Agent Skills\n\nAgent Skills are folders of instructions, scripts, and resources that AI agents can discover and use to perform at specific tasks. Write once, use everywhere.\n\nCodex uses skills to help package capabilities that teams and individuals can use to complete specific tasks in a repeatable way. This repository catalogs skills for use and distribution with Codex.\n\nLearn more:\n- [Using skills in Codex](https://developers.openai.com/codex/skills)\n- [Create custom skills in Codex](https://developers.openai.com/codex/skills/cre...",
-      "categoryCode": "developer",
-      "categoryName": { "zh": "编程开发", "en": "Developer Skills" },
-      "tags": ["Codex", "OpenAI", "官方", "Skills"],
-      "audiences": ["developer", "beginner"],
-      "useCases": [
-        {
-          "zh": "适合程序员把 SKILL.md 固化成可复用开发流程。",
-          "en": "Useful for developers turning SKILL.md into reusable workflows."
-        }
-      ],
-      "skillMdPaths": [
-        "skills/.curated/aspnet-core/SKILL.md",
-        "skills/.curated/chatgpt-apps/SKILL.md",
-        "skills/.curated/cli-creator/SKILL.md",
-        "skills/.curated/cloudflare-deploy/SKILL.md",
-        "skills/.curated/define-goal/SKILL.md",
-        "skills/.curated/figma-code-connect-components/SKILL.md",
-        "skills/.curated/figma-create-design-system-rules/SKILL.md",
-        "skills/.curated/figma-create-new-file/SKILL.md",
-        "skills/.curated/figma-generate-design/SKILL.md",
-        "skills/.curated/figma-generate-library/SKILL.md",
-        "skills/.curated/figma-implement-design/SKILL.md",
-        "skills/.curated/figma-use/SKILL.md",
-        "skills/.curated/figma/SKILL.md",
-        "skills/.curated/gh-address-comments/SKILL.md",
-        "skills/.curated/gh-fix-ci/SKILL.md",
-        "skills/.curated/hatch-pet/SKILL.md",
-        "skills/.curated/jupyter-notebook/SKILL.md",
-        "skills/.curated/linear/SKILL.md",
-        "skills/.curated/migrate-to-codex/SKILL.md",
-        "skills/.curated/netlify-deploy/SKILL.md",
-        "skills/.curated/notion-knowledge-capture/SKILL.md",
-        "skills/.curated/notion-meeting-intelligence/SKILL.md",
-        "skills/.curated/notion-research-documentation/SKILL.md",
-        "skills/.curated/notion-spec-to-implementation/SKILL.md",
-        "skills/.curated/openai-docs/SKILL.md",
-        "skills/.curated/pdf/SKILL.md",
-        "skills/.curated/playwright-interactive/SKILL.md",
-        "skills/.curated/playwright/SKILL.md",
-        "skills/.curated/render-deploy/SKILL.md",
-        "skills/.curated/screenshot/SKILL.md",
-        "skills/.curated/security-best-practices/SKILL.md",
-        "skills/.curated/security-ownership-map/SKILL.md",
-        "skills/.curated/security-threat-model/SKILL.md",
-        "skills/.curated/sentry/SKILL.md",
-        "skills/.curated/speech/SKILL.md",
-        "skills/.curated/transcribe/SKILL.md",
-        "skills/.curated/vercel-deploy/SKILL.md",
-        "skills/.curated/winui-app/SKILL.md",
-        "skills/.curated/yeet/SKILL.md",
-        "skills/.system/imagegen/SKILL.md",
-        "skills/.system/openai-docs/SKILL.md",
-        "skills/.system/plugin-creator/SKILL.md",
-        "skills/.system/skill-creator/SKILL.md",
-        "skills/.system/skill-installer/SKILL.md"
-      ],
-      "stars": 30948,
-      "forks": 2235,
-      "openIssues": 305,
-      "watchers": 30948,
-      "language": "Python",
-      "license": "",
-      "topics": [],
-      "homepage": "",
-      "htmlUrl": "https://github.com/openai/skills",
-      "createdAt": "2025-11-25T06:25:42Z",
-      "updatedAt": "2026-12-31T18:21:35Z",
-      "pushedAt": "2026-10-28T17:31:41Z",
-      "lastFetchedAt": "2026-12-31T18:58:11.874Z",
-      "fetchStatus": "ok",
-      "rank": 2,
-      "rankByCategory": 1,
-      "growth7d": 185,
-      "growth30d": 1698,
-      "rankDelta7d": 0,
-      "rankDelta30d": 0,
-      "trendStatus": "ready",
-      "chineseScore": 45,
-      "skillSignalScore": 100,
-      "featured": true,
-      "ecosystems": [
-        {
-          "ecosystem": "codex",
-          "compatible": true,
-          "verified": false,
-          "badge": "Codex Compatible"
-        },
-        {
-          "ecosystem": "universal",
-          "compatible": true,
-          "verified": false,
-          "badge": "Universal"
-        }
-      ],
-      "hnMetric": null,
-      "productHuntVotes": null,
-      "relatedMCPs": [],
-      "popularityScore": 100,
-      "activityScore": 0,
-      "adoptionScore": 100,
-      "officialScore": 20,
-      "ecosystemScore": 0,
-      "compositeScore": 48,
-      "releaseCount": 0,
-      "latestRelease": "",
-      "weeklyCommits": 0,
-      "contributors": 35,
-      "platform": "codex",
-      "safetyLevel": "review",
-      "safetyNotes": [
-        "High issue count, possible unresolved problems",
-        "No open source license"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "fetchedAt": "2026-12-31T18:58:15.178Z",
-          "ok": true,
-          "errors": []
-        },
-        {
-          "source": "github-stats",
-          "fetchedAt": "2026-12-31T18:58:15.178Z",
-          "ok": false,
-          "errors": []
-        }
-      ],
-      "primarySource": "github",
-      "hasSkillMd": true,
-      "hasReadme": true,
-      "hasRelease": false,
-      "id": "openai/skills"
     },
     {
       "repo": "bergside/awesome-design-skills",
@@ -412,10 +272,10 @@
         "skills/vibrant/SKILL.md",
         "skills/vintage/SKILL.md"
       ],
-      "stars": 4245,
+      "stars": 4248,
       "forks": 400,
       "openIssues": 19,
-      "watchers": 4245,
+      "watchers": 4248,
       "language": "",
       "license": "MIT",
       "topics": [
@@ -441,16 +301,16 @@
       "homepage": "https://www.typeui.sh/design-skills",
       "htmlUrl": "https://github.com/bergside/awesome-design-skills",
       "createdAt": "2026-03-09T08:55:36Z",
-      "updatedAt": "2026-12-31T15:16:16Z",
+      "updatedAt": "2026-12-31T23:04:07Z",
       "pushedAt": "2026-06-28T10:05:22Z",
-      "lastFetchedAt": "2026-12-31T18:58:11.874Z",
+      "lastFetchedAt": "2027-01-01T00:14:28.023Z",
       "fetchStatus": "ok",
-      "rank": 3,
+      "rank": 2,
       "rankByCategory": 1,
-      "growth7d": 76,
-      "growth30d": 391,
-      "rankDelta7d": 0,
-      "rankDelta30d": 0,
+      "growth7d": 63,
+      "growth30d": 383,
+      "rankDelta7d": 1,
+      "rankDelta30d": 1,
       "trendStatus": "ready",
       "chineseScore": 45,
       "skillSignalScore": 100,
@@ -494,13 +354,13 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2026-12-31T18:58:15.178Z",
+          "fetchedAt": "2027-01-01T00:14:31.638Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2026-12-31T18:58:15.178Z",
+          "fetchedAt": "2027-01-01T00:14:31.638Z",
           "ok": false,
           "errors": []
         }
@@ -588,14 +448,14 @@
       "createdAt": "2025-12-29T05:00:00Z",
       "updatedAt": "2026-12-31T18:44:56Z",
       "pushedAt": "2026-08-23T03:25:28Z",
-      "lastFetchedAt": "2026-12-31T18:58:11.874Z",
+      "lastFetchedAt": "2027-01-01T00:14:28.023Z",
       "fetchStatus": "ok",
-      "rank": 4,
+      "rank": 3,
       "rankByCategory": 2,
-      "growth7d": 66,
-      "growth30d": 185,
-      "rankDelta7d": 0,
-      "rankDelta30d": 0,
+      "growth7d": 59,
+      "growth30d": 181,
+      "rankDelta7d": 1,
+      "rankDelta30d": 1,
       "trendStatus": "ready",
       "chineseScore": 54,
       "skillSignalScore": 100,
@@ -639,13 +499,13 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2026-12-31T18:58:15.178Z",
+          "fetchedAt": "2027-01-01T00:14:31.638Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2026-12-31T18:58:15.178Z",
+          "fetchedAt": "2027-01-01T00:14:31.638Z",
           "ok": false,
           "errors": []
         }
@@ -717,14 +577,14 @@
       "createdAt": "2025-10-18T15:01:46Z",
       "updatedAt": "2026-12-28T20:47:40Z",
       "pushedAt": "2026-09-15T17:31:46Z",
-      "lastFetchedAt": "2026-12-31T18:58:11.874Z",
+      "lastFetchedAt": "2027-01-01T00:14:28.023Z",
       "fetchStatus": "ok",
-      "rank": 5,
+      "rank": 4,
       "rankByCategory": 1,
       "growth7d": 2,
-      "growth30d": 8,
-      "rankDelta7d": 0,
-      "rankDelta30d": 0,
+      "growth30d": 7,
+      "rankDelta7d": 1,
+      "rankDelta30d": 1,
       "trendStatus": "ready",
       "chineseScore": 49,
       "skillSignalScore": 70,
@@ -774,13 +634,13 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2026-12-31T18:58:15.178Z",
+          "fetchedAt": "2027-01-01T00:14:31.638Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2026-12-31T18:58:15.178Z",
+          "fetchedAt": "2027-01-01T00:14:31.638Z",
           "ok": false,
           "errors": []
         }
@@ -988,14 +848,14 @@
       "createdAt": "2026-05-12T06:26:09Z",
       "updatedAt": "2026-12-31T08:20:50Z",
       "pushedAt": "2026-11-24T07:29:18Z",
-      "lastFetchedAt": "2026-12-31T18:58:11.874Z",
+      "lastFetchedAt": "2027-01-01T00:14:28.023Z",
       "fetchStatus": "ok",
-      "rank": 6,
+      "rank": 5,
       "rankByCategory": 1,
-      "growth7d": 8,
+      "growth7d": 7,
       "growth30d": 21,
-      "rankDelta7d": 0,
-      "rankDelta30d": 0,
+      "rankDelta7d": 1,
+      "rankDelta30d": 1,
       "trendStatus": "ready",
       "chineseScore": 100,
       "skillSignalScore": 100,
@@ -1033,19 +893,19 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2026-12-31T18:58:15.178Z",
+          "fetchedAt": "2027-01-01T00:14:31.638Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2026-12-31T18:58:15.178Z",
+          "fetchedAt": "2027-01-01T00:14:31.638Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-timeline",
-          "fetchedAt": "2026-12-31T18:58:15.178Z",
+          "fetchedAt": "2027-01-01T00:14:31.638Z",
           "ok": true,
           "errors": []
         }
@@ -9570,14 +9430,14 @@
       "createdAt": "2026-02-13T01:01:34Z",
       "updatedAt": "2026-12-31T02:49:21Z",
       "pushedAt": "2026-12-30T13:31:26Z",
-      "lastFetchedAt": "2026-12-31T18:58:11.874Z",
+      "lastFetchedAt": "2027-01-01T00:14:28.023Z",
       "fetchStatus": "ok",
-      "rank": 7,
+      "rank": 6,
       "rankByCategory": 1,
       "growth7d": 5,
-      "growth30d": 9,
-      "rankDelta7d": 0,
-      "rankDelta30d": 0,
+      "growth30d": 8,
+      "rankDelta7d": 1,
+      "rankDelta30d": 1,
       "trendStatus": "ready",
       "chineseScore": 100,
       "skillSignalScore": 100,
@@ -9639,13 +9499,13 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2026-12-31T18:58:15.178Z",
+          "fetchedAt": "2027-01-01T00:14:31.638Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2026-12-31T18:58:15.178Z",
+          "fetchedAt": "2027-01-01T00:14:31.638Z",
           "ok": false,
           "errors": []
         }
@@ -9655,25 +9515,101 @@
       "hasReadme": true,
       "hasRelease": false,
       "id": "lingxling/awesome-skills-cn"
+    },
+    {
+      "repo": "openai/skills",
+      "name": "skills",
+      "descriptionZh": "OpenAI Codex Skills Catalog，适合了解官方 SKILL.md 组织方式和可复用技能结构。",
+      "descriptionEn": "OpenAI Codex Skills Catalog for learning official SKILL.md structure and reusable skill patterns.",
+      "readmeSnippetZh": "",
+      "readmeSnippetEn": "",
+      "categoryCode": "developer",
+      "categoryName": { "zh": "编程开发", "en": "Developer Skills" },
+      "tags": ["Codex", "OpenAI", "官方", "Skills"],
+      "audiences": ["developer", "beginner"],
+      "useCases": [],
+      "skillMdPaths": [],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "watchers": 0,
+      "language": "",
+      "license": "",
+      "topics": [],
+      "homepage": "",
+      "htmlUrl": "https://github.com/openai/skills",
+      "createdAt": "",
+      "updatedAt": "",
+      "pushedAt": "",
+      "lastFetchedAt": "2027-01-01T00:14:28.023Z",
+      "fetchStatus": "error",
+      "errorMessage": "Repository is archived or disabled.",
+      "rank": 7,
+      "rankByCategory": 1,
+      "growth7d": null,
+      "growth30d": null,
+      "rankDelta7d": null,
+      "rankDelta30d": null,
+      "trendStatus": "collecting",
+      "chineseScore": 58,
+      "skillSignalScore": 0,
+      "featured": true,
+      "ecosystems": [
+        {
+          "ecosystem": "codex",
+          "compatible": true,
+          "verified": false,
+          "badge": "Codex Compatible"
+        }
+      ],
+      "hnMetric": null,
+      "productHuntVotes": null,
+      "relatedMCPs": [],
+      "popularityScore": 0,
+      "activityScore": 0,
+      "adoptionScore": 0,
+      "officialScore": 0,
+      "ecosystemScore": 0,
+      "compositeScore": 0,
+      "releaseCount": 0,
+      "latestRelease": null,
+      "weeklyCommits": 0,
+      "contributors": 0,
+      "platform": "generic",
+      "safetyLevel": "review",
+      "safetyNotes": ["GitHub API refresh failed"],
+      "sources": [
+        {
+          "source": "manual",
+          "fetchedAt": "2027-01-01T00:14:31.638Z",
+          "ok": false,
+          "errors": ["API unavailable"]
+        }
+      ],
+      "primarySource": "manual",
+      "hasSkillMd": false,
+      "hasReadme": false,
+      "hasRelease": false,
+      "id": "openai/skills"
     }
   ],
   "ecosystemBreakdown": {
     "claude": 5,
     "codex": 6,
     "copilot": 2,
-    "universal": 7,
+    "universal": 6,
     "huggingface": 1,
     "mcp": 1
   },
   "platformBreakdown": {
     "claude": 4,
-    "codex": 2,
+    "codex": 1,
     "copilot": 0,
-    "generic": 1,
+    "generic": 2,
     "unknown": 0
   },
-  "sourceBreakdown": { "github": 7 },
+  "sourceBreakdown": { "github": 6, "manual": 1 },
   "totalEcosystemSources": 6,
-  "lastEcosystemSync": "2026-12-31T18:58:15.178Z",
+  "lastEcosystemSync": "2027-01-01T00:14:31.639Z",
   "hnMentionsCount": 0
 }
