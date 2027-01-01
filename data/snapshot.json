@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-01T15:51:17.583Z",
+  "generatedAt": "2027-01-01T22:00:20.758Z",
   "source": "agent-skills-radar",
   "categories": [
     {
@@ -103,9 +103,9 @@
       "homepage": "",
       "htmlUrl": "https://github.com/Yuan1z0825/nature-skills",
       "createdAt": "2026-04-24T03:11:46Z",
-      "updatedAt": "2027-01-01T15:39:10Z",
+      "updatedAt": "2027-01-01T19:57:34Z",
       "pushedAt": "2027-01-01T04:17:08Z",
-      "lastFetchedAt": "2027-01-01T15:51:17.583Z",
+      "lastFetchedAt": "2027-01-01T22:00:20.758Z",
       "fetchStatus": "ok",
       "rank": 1,
       "rankByCategory": 1,
@@ -150,19 +150,19 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2027-01-01T15:51:21.577Z",
+          "fetchedAt": "2027-01-01T22:00:24.386Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2027-01-01T15:51:21.577Z",
+          "fetchedAt": "2027-01-01T22:00:24.386Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-timeline",
-          "fetchedAt": "2027-01-01T15:51:21.577Z",
+          "fetchedAt": "2027-01-01T22:00:24.386Z",
           "ok": true,
           "errors": []
         }
@@ -272,10 +272,10 @@
         "skills/vibrant/SKILL.md",
         "skills/vintage/SKILL.md"
       ],
-      "stars": 4250,
+      "stars": 4254,
       "forks": 402,
       "openIssues": 19,
-      "watchers": 4250,
+      "watchers": 4254,
       "language": "",
       "license": "MIT",
       "topics": [
@@ -301,14 +301,14 @@
       "homepage": "https://www.typeui.sh/design-skills",
       "htmlUrl": "https://github.com/bergside/awesome-design-skills",
       "createdAt": "2026-03-09T08:55:36Z",
-      "updatedAt": "2027-01-01T06:00:24Z",
+      "updatedAt": "2027-01-01T21:18:05Z",
       "pushedAt": "2026-06-28T10:05:22Z",
-      "lastFetchedAt": "2027-01-01T15:51:17.583Z",
+      "lastFetchedAt": "2027-01-01T22:00:20.758Z",
       "fetchStatus": "ok",
       "rank": 2,
       "rankByCategory": 1,
-      "growth7d": 65,
-      "growth30d": 385,
+      "growth7d": 69,
+      "growth30d": 389,
       "rankDelta7d": 1,
       "rankDelta30d": 1,
       "trendStatus": "ready",
@@ -354,13 +354,13 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2027-01-01T15:51:21.578Z",
+          "fetchedAt": "2027-01-01T22:00:24.386Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2027-01-01T15:51:21.578Z",
+          "fetchedAt": "2027-01-01T22:00:24.386Z",
           "ok": false,
           "errors": []
         }
@@ -427,10 +427,10 @@
         "skills/research-zh/research-report/SKILL.md",
         "skills/research-zh/research/SKILL.md"
       ],
-      "stars": 2823,
+      "stars": 2824,
       "forks": 226,
       "openIssues": 6,
-      "watchers": 2823,
+      "watchers": 2824,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -446,14 +446,14 @@
       "homepage": "",
       "htmlUrl": "https://github.com/Weizhena/Deep-Research-skills",
       "createdAt": "2025-12-29T05:00:00Z",
-      "updatedAt": "2027-01-01T14:24:07Z",
+      "updatedAt": "2027-01-01T16:21:19Z",
       "pushedAt": "2026-08-23T03:25:28Z",
-      "lastFetchedAt": "2027-01-01T15:51:17.583Z",
+      "lastFetchedAt": "2027-01-01T22:00:20.758Z",
       "fetchStatus": "ok",
       "rank": 3,
       "rankByCategory": 2,
-      "growth7d": 61,
-      "growth30d": 183,
+      "growth7d": 62,
+      "growth30d": 184,
       "rankDelta7d": 1,
       "rankDelta30d": 1,
       "trendStatus": "ready",
@@ -499,13 +499,13 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2027-01-01T15:51:21.578Z",
+          "fetchedAt": "2027-01-01T22:00:24.386Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2027-01-01T15:51:21.578Z",
+          "fetchedAt": "2027-01-01T22:00:24.386Z",
           "ok": false,
           "errors": []
         }
@@ -577,7 +577,7 @@
       "createdAt": "2025-10-18T15:01:46Z",
       "updatedAt": "2027-01-01T09:56:45Z",
       "pushedAt": "2026-09-15T17:31:46Z",
-      "lastFetchedAt": "2027-01-01T15:51:17.583Z",
+      "lastFetchedAt": "2027-01-01T22:00:20.758Z",
       "fetchStatus": "ok",
       "rank": 4,
       "rankByCategory": 1,
@@ -634,13 +634,13 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2027-01-01T15:51:21.578Z",
+          "fetchedAt": "2027-01-01T22:00:24.386Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2027-01-01T15:51:21.578Z",
+          "fetchedAt": "2027-01-01T22:00:24.386Z",
           "ok": false,
           "errors": []
         }
@@ -848,7 +848,7 @@
       "createdAt": "2026-05-12T06:26:09Z",
       "updatedAt": "2026-12-31T08:20:50Z",
       "pushedAt": "2026-11-24T07:29:18Z",
-      "lastFetchedAt": "2027-01-01T15:51:17.583Z",
+      "lastFetchedAt": "2027-01-01T22:00:20.758Z",
       "fetchStatus": "ok",
       "rank": 5,
       "rankByCategory": 1,
@@ -878,14 +878,14 @@
       "productHuntVotes": null,
       "relatedMCPs": [],
       "popularityScore": 76,
-      "activityScore": 0,
+      "activityScore": 4,
       "adoptionScore": 58,
       "officialScore": 20,
       "ecosystemScore": 0,
-      "compositeScore": 34,
+      "compositeScore": 35,
       "releaseCount": 0,
       "latestRelease": "",
-      "weeklyCommits": 0,
+      "weeklyCommits": 2,
       "contributors": 7,
       "platform": "claude",
       "safetyLevel": "review",
@@ -893,14 +893,20 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2027-01-01T15:51:21.578Z",
+          "fetchedAt": "2027-01-01T22:00:24.386Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2027-01-01T15:51:21.578Z",
-          "ok": false,
+          "fetchedAt": "2027-01-01T22:00:24.386Z",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "source": "github-timeline",
+          "fetchedAt": "2027-01-01T22:00:24.386Z",
+          "ok": true,
           "errors": []
         }
       ],
@@ -9424,7 +9430,7 @@
       "createdAt": "2026-02-13T01:01:34Z",
       "updatedAt": "2027-01-01T00:36:34Z",
       "pushedAt": "2026-12-30T13:31:26Z",
-      "lastFetchedAt": "2027-01-01T15:51:17.583Z",
+      "lastFetchedAt": "2027-01-01T22:00:20.758Z",
       "fetchStatus": "ok",
       "rank": 6,
       "rankByCategory": 1,
@@ -9478,11 +9484,11 @@
       "productHuntVotes": null,
       "relatedMCPs": [],
       "popularityScore": 75,
-      "activityScore": 19,
+      "activityScore": 18,
       "adoptionScore": 45,
       "officialScore": 0,
       "ecosystemScore": 0,
-      "compositeScore": 33,
+      "compositeScore": 32,
       "releaseCount": 0,
       "latestRelease": "",
       "weeklyCommits": 0,
@@ -9493,13 +9499,13 @@
       "sources": [
         {
           "source": "github",
-          "fetchedAt": "2027-01-01T15:51:21.578Z",
+          "fetchedAt": "2027-01-01T22:00:24.386Z",
           "ok": true,
           "errors": []
         },
         {
           "source": "github-stats",
-          "fetchedAt": "2027-01-01T15:51:21.578Z",
+          "fetchedAt": "2027-01-01T22:00:24.386Z",
           "ok": false,
           "errors": []
         }
@@ -9535,7 +9541,7 @@
       "createdAt": "",
       "updatedAt": "",
       "pushedAt": "",
-      "lastFetchedAt": "2027-01-01T15:51:17.583Z",
+      "lastFetchedAt": "2027-01-01T22:00:20.758Z",
       "fetchStatus": "error",
       "errorMessage": "Repository is archived or disabled.",
       "rank": 7,
@@ -9575,7 +9581,7 @@
       "sources": [
         {
           "source": "manual",
-          "fetchedAt": "2027-01-01T15:51:21.578Z",
+          "fetchedAt": "2027-01-01T22:00:24.386Z",
           "ok": false,
           "errors": ["API unavailable"]
         }
@@ -9604,6 +9610,6 @@
   },
   "sourceBreakdown": { "github": 6, "manual": 1 },
   "totalEcosystemSources": 6,
-  "lastEcosystemSync": "2027-01-01T15:51:21.578Z",
+  "lastEcosystemSync": "2027-01-01T22:00:24.386Z",
   "hnMentionsCount": 0
 }
