@@ -1,18 +1,11 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2027-01-01T22:00:20.758Z",
+  "generatedAt": "2027-01-02T02:37:10.624Z",
   "retentionDays": 180,
   "repositories": [
     {
       "repo": "bergside/awesome-design-skills",
       "samples": [
-        {
-          "date": "2026-07-06",
-          "stars": 1621,
-          "forks": 153,
-          "rank": 4,
-          "rankByCategory": 1
-        },
         {
           "date": "2026-07-07",
           "stars": 1655,
@@ -1265,19 +1258,19 @@
           "forks": 402,
           "rank": 2,
           "rankByCategory": 1
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 4256,
+          "forks": 402,
+          "rank": 2,
+          "rankByCategory": 1
         }
       ]
     },
     {
       "repo": "FrancyJGLisboa/agent-skill-creator",
       "samples": [
-        {
-          "date": "2026-07-06",
-          "stars": 1749,
-          "forks": 214,
-          "rank": 3,
-          "rankByCategory": 1
-        },
         {
           "date": "2026-07-07",
           "stars": 1765,
@@ -2530,19 +2523,19 @@
           "forks": 266,
           "rank": 4,
           "rankByCategory": 1
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 2425,
+          "forks": 266,
+          "rank": 4,
+          "rankByCategory": 1
         }
       ]
     },
     {
       "repo": "lingxling/awesome-skills-cn",
       "samples": [
-        {
-          "date": "2026-07-06",
-          "stars": 172,
-          "forks": 34,
-          "rank": 7,
-          "rankByCategory": 1
-        },
         {
           "date": "2026-07-07",
           "stars": 172,
@@ -3795,19 +3788,19 @@
           "forks": 57,
           "rank": 6,
           "rankByCategory": 1
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 352,
+          "forks": 57,
+          "rank": 6,
+          "rankByCategory": 1
         }
       ]
     },
     {
       "repo": "openai/skills",
       "samples": [
-        {
-          "date": "2026-07-06",
-          "stars": 23313,
-          "forks": 1582,
-          "rank": 2,
-          "rankByCategory": 1
-        },
         {
           "date": "2026-07-07",
           "stars": 23348,
@@ -5060,13 +5053,6 @@
       "repo": "redfox-data/redfox-community",
       "samples": [
         {
-          "date": "2026-07-06",
-          "stars": 223,
-          "forks": 37,
-          "rank": 6,
-          "rankByCategory": 1
-        },
-        {
           "date": "2026-07-07",
           "stars": 225,
           "forks": 37,
@@ -6318,19 +6304,19 @@
           "forks": 68,
           "rank": 5,
           "rankByCategory": 1
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 493,
+          "forks": 68,
+          "rank": 5,
+          "rankByCategory": 1
         }
       ]
     },
     {
       "repo": "Weizhena/Deep-Research-skills",
       "samples": [
-        {
-          "date": "2026-07-06",
-          "stars": 1536,
-          "forks": 118,
-          "rank": 5,
-          "rankByCategory": 2
-        },
         {
           "date": "2026-07-07",
           "stars": 1546,
@@ -7583,19 +7569,19 @@
           "forks": 226,
           "rank": 3,
           "rankByCategory": 2
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 2825,
+          "forks": 226,
+          "rank": 3,
+          "rankByCategory": 2
         }
       ]
     },
     {
       "repo": "Yuan1z0825/nature-skills",
       "samples": [
-        {
-          "date": "2026-07-06",
-          "stars": 26524,
-          "forks": 1611,
-          "rank": 1,
-          "rankByCategory": 1
-        },
         {
           "date": "2026-07-07",
           "stars": 26842,
@@ -8845,6 +8831,13 @@
         {
           "date": "2027-01-01",
           "stars": 58850,
+          "forks": 2997,
+          "rank": 1,
+          "rankByCategory": 1
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 58853,
           "forks": 2997,
           "rank": 1,
           "rankByCategory": 1
